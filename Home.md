@@ -33,5 +33,5 @@
 Проект находится на этапе инициации и планирования.
 ## Команда и процесс разработки
 
-- [Team](https://github.com/Ch1lze/project/wiki/Home/Team) — состав команды, распределение ролей, RACI-матрица и должностные инструкции.
-- [Development](https://github.com/Ch1lze/project/wiki/Home/Development) — процесс разработки, Scrum, Definition of Done и правила работы с Kanban-доской
+- [Team](https://github.com/Ch1lze/project/wiki/Team) — состав команды, распределение ролей, RACI-матрица и должностные инструкции.
+- [Development](https://github.com/Ch1lze/project/wiki/Development) — процесс разработки, Scrum, Definition of Done и правила работы с Kanban-доской.
