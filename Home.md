@@ -33,5 +33,5 @@
 Проект находится на этапе инициации и планирования.
 ## Команда и процесс разработки
 
-- [[Team](https://chatgpt.com/c/Team)](Team) — состав команды, распределение ролей, RACI-матрица и должностные инструкции.
-- [[Development](https://chatgpt.com/c/Development)](Development) — модель разработки, процесс работы команды, Scrum, Definition of Done и правила Kanban-доски.
+- [Team](https://github.com/Ch1lze/project/wiki/Home/Team) — состав команды, распределение ролей, RACI-матрица и должностные инструкции.
+- [Development](https://github.com/Ch1lze/project/wiki/Home/Development) — процесс разработки, Scrum, Definition of Done и правила работы с Kanban-доской
