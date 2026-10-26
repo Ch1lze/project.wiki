@@ -10,18 +10,18 @@
 
 Провести инициацию программного проекта, оценить несколько проектных идей и разработать концепцию выбранного проекта.
 
-Структура Wiki
+##Структура Wiki
 
-[Requirements](https://github.com/Ch1lze/project/wiki/Home/Requirements) — функциональные требования и пользовательские сценарии.
-[Non-functional-requirements](https://github.com/Ch1lze/project/wiki/Home/Non-functional-requirements) — нефункциональные требования и показатели качества.
-[Architecture](https://github.com/Ch1lze/project/wiki/Home/Architecture) — HLD-диаграмма и описание архитектуры системы.
-[WBS](https://github.com/Ch1lze/project/wiki/Home/WBS) — структурная декомпозиция проекта и связь с бэклогом.
-[Ideas](https://github.com/Ch1lze/project/wiki/Home/Ideas) — описание идей проекта.
-[Evaluation](https://github.com/Ch1lze/project/wiki/Home/Evaluation) — оценка идей и выбор проекта.
-[Concept](https://github.com/Ch1lze/project/wiki/Home/Concept) — концепция проекта.
-[Stakeholders](https://github.com/Ch1lze/project/wiki/Home/Stakeholders) — заинтересованные стороны.
-[Team](https://github.com/Ch1lze/project/wiki/Home/Team) — состав команды и распределение ролей.
-[Development](https://github.com/Ch1lze/project/wiki/Home/Development) — процесс разработки и правила работы с проектом.
+*[Requirements](https://github.com/Ch1lze/project/wiki/Home/Requirements) — функциональные требования и пользовательские сценарии.
+*[Non-functional-requirements](https://github.com/Ch1lze/project/wiki/Home/Non-functional-requirements) — нефункциональные требования и показатели качества.
+*[Architecture](https://github.com/Ch1lze/project/wiki/Home/Architecture) — HLD-диаграмма и описание архитектуры системы.
+*[WBS](https://github.com/Ch1lze/project/wiki/Home/WBS) — структурная декомпозиция проекта и связь с бэклогом.
+*[Ideas](https://github.com/Ch1lze/project/wiki/Home/Ideas) — описание идей проекта.
+*[Evaluation](https://github.com/Ch1lze/project/wiki/Home/Evaluation) — оценка идей и выбор проекта.
+*[Concept](https://github.com/Ch1lze/project/wiki/Home/Concept) — концепция проекта.
+*[Stakeholders](https://github.com/Ch1lze/project/wiki/Home/Stakeholders) — заинтересованные стороны.
+*[Team](https://github.com/Ch1lze/project/wiki/Home/Team) — состав команды и распределение ролей.
+*[Development](https://github.com/Ch1lze/project/wiki/Home/Development) — процесс разработки и правила работы с проектом.
 
 ## Участники
 
