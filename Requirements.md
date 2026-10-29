@@ -12,7 +12,7 @@
 
 Пользователь может загрузить файл с данными о ДТП в формате CSV или Excel. Система проверяет возможность чтения файла и сообщает об ошибках.
 
-Подробнее: [Data upload](https://github.com/Ch1lze/project/wiki/Data-upload)
+Подробнее: [Data upload](https://github.com/Ch1lze/project/wiki/Data‐upload)
 
 ### F2. Проверка и подготовка данных
 
