@@ -48,19 +48,14 @@
 
 После изменения фильтров система обновляет таблицу, статистические показатели и графики.
 
-Подробнее: [Results-update](https://github.com/Ch1lze/project/wiki/Results-update)
+Подробнее: [Results-update](https://github.com/Ch1lze/project/wiki/Results‐update)
 
 ### F8. Обработка ошибок
 
 При проблемах с файлом или обработкой данных система выводит понятное сообщение и не завершает работу аварийно.
 
-Подробнее: [Error-handling](https://github.com/Ch1lze/project/wiki/Error-handling)
+Подробнее: [Error-handling](https://github.com/Ch1lze/project/wiki/Error‐handling)
 
-### F8. Обработка ошибок
-
-При загрузке неподдерживаемого файла, отсутствии необходимых данных или ошибках обработки система выводит понятное сообщение и не завершает работу аварийно.
-
-Подробнее: [Error-handling](Error-handling)
 ## 3. Пользовательские сценарии (Use Cases)
 
 ### UC-01. Загрузка CSV-файла
