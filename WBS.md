@@ -2,7 +2,7 @@
 
 ## 1. Анализ и планирование
 
-- **1.1.** Анализ требований к системе — [[Issue #3](https://github.com/Ch1lze/project/issues/3)](https://github.com/Ch1lze/project/issues/3).
+- 1.1. Анализ требований к системе — [Анализ требований к системе](https://github.com/Ch1lze/project/issues/3).
 - **1.2.** Подготовка и проверка набора данных о ДТП — [[Issue #19](https://github.com/Ch1lze/project/issues/19)](https://github.com/Ch1lze/project/issues/19).
 - **1.3.** Определение критериев качества и приоритетов.
 
