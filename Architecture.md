@@ -6,8 +6,7 @@
 
 ![HLD — архитектура системы анализа ДТП](https://github.com/Ch1lze/project/blob/main/docs/hld.png?raw=true)
 
-**Исходный код диаграммы:** [[docs/hld.puml](https://github.com/Ch1lze/project/blob/main/docs/hld.puml)](https://github.com/Ch1lze/project/blob/main/docs/hld.puml)
-
+**Исходный код диаграммы:** [Открыть PlantUML](https://github.com/Ch1lze/project/blob/main/docs/hld.puml)
 ## 2. Описание компонентов
 
 ### Интерфейс Streamlit
