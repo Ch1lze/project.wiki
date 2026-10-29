@@ -18,19 +18,19 @@
 
 Система проверяет наличие необходимых столбцов и корректность значений. При обнаружении проблем пользователь получает понятное сообщение.
 
-Подробнее: [Data-validation](https://github.com/Ch1lze/project/wiki/Data-validation)
+Подробнее: [Data-validation](https://github.com/Ch1lze/project/wiki/Data‐validation)
 
 ### F3. Просмотр данных в таблице
 
 Система отображает загруженные данные в табличном виде.
 
-Подробнее: [Data-table](https://github.com/Ch1lze/project/wiki/Data-table)
+Подробнее: [Data-table](https://github.com/Ch1lze/project/wiki/Data‐table)
 
 ### F4. Фильтрация данных
 
 Пользователь может отбирать записи по региону и году, если соответствующие поля присутствуют в наборе данных.
 
-Подробнее: [Data-filtering](https://github.com/Ch1lze/project/wiki/Data-filtering)
+Подробнее: [Data-filtering](https://github.com/Ch1lze/project/wiki/Data‐filtering)
 
 ### F5. Расчёт статистических показателей
 
