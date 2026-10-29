@@ -6,47 +6,55 @@
 
 Основные пользователи системы — люди, которым необходимо изучать данные о ДТП и сравнивать показатели по регионам и другим доступным характеристикам.
 
-## 2. Основные функции системы
+2. Основные функции системы
 
-### F1. Загрузка данных
+F1. Загрузка данных
+
 Пользователь может загрузить файл с данными о ДТП в формате CSV или Excel. Система проверяет возможность чтения файла и сообщает об ошибках.
 
-Подробнее: [[Data-upload](https://github.com/Ch1lze/project/wiki/Data-upload)](https://github.com/Ch1lze/project/wiki/Data-upload).
+Подробнее: [Data-upload](https://github.com/Ch1lze/project/wiki/Data-upload).
 
-### F2. Проверка и подготовка данных
+F2. Проверка и подготовка данных
+
 Система проверяет наличие необходимых столбцов и корректность значений.
 
-Подробнее: [[Data-validation](https://github.com/Ch1lze/project/wiki/Data-validation)](https://github.com/Ch1lze/project/wiki/Data-validation).
+Подробнее: [Data-validation](https://github.com/Ch1lze/project/wiki/Data-validation).
 
-### F3. Просмотр данных в таблице
+F3. Просмотр данных в таблице
+
 Система отображает загруженные данные в табличном виде.
 
-Подробнее: [[Data-table](https://github.com/Ch1lze/project/wiki/Data-table)](https://github.com/Ch1lze/project/wiki/Data-table).
+Подробнее: [Data-table](https://github.com/Ch1lze/project/wiki/Data-table).
 
-### F4. Фильтрация данных
+F4. Фильтрация данных
+
 Пользователь может отбирать записи по региону и году, если соответствующие поля присутствуют.
 
-Подробнее: [[Data-filtering](https://github.com/Ch1lze/project/wiki/Data-filtering)](https://github.com/Ch1lze/project/wiki/Data-filtering).
+Подробнее: [Data-filtering](https://github.com/Ch1lze/project/wiki/Data-filtering).
 
-### F5. Расчёт статистических показателей
+F5. Расчёт статистических показателей
+
 Система рассчитывает доступные статистические характеристики количественных данных.
 
-Подробнее: [[Statistics](https://github.com/Ch1lze/project/wiki/Statistics)](https://github.com/Ch1lze/project/wiki/Statistics).
+Подробнее: [Statistics](https://github.com/Ch1lze/project/wiki/Statistics).
 
-### F6. Построение графиков
+F6. Построение графиков
+
 Система строит графики для сравнения показателей и выявления закономерностей.
 
-Подробнее: [[Charts](https://github.com/Ch1lze/project/wiki/Charts)](https://github.com/Ch1lze/project/wiki/Charts).
+Подробнее: [Charts](https://github.com/Ch1lze/project/wiki/Charts).
 
-### F7. Обновление результатов
+F7. Обновление результатов
+
 После изменения фильтров система обновляет таблицу, статистические показатели и графики.
 
-Подробнее: [[Results-update](https://github.com/Ch1lze/project/wiki/Results-update)](https://github.com/Ch1lze/project/wiki/Results-update).
+Подробнее: [Results-update](https://github.com/Ch1lze/project/wiki/Results-update).
 
-### F8. Обработка ошибок
+F8. Обработка ошибок
+
 При проблемах с файлом или обработкой данных система выводит понятное сообщение.
 
-Подробнее: [[Error-handling](https://github.com/Ch1lze/project/wiki/Error-handling)](https://github.com/Ch1lze/project/wiki/Error-handling).
+Подробнее: [Error-handling](https://github.com/Ch1lze/project/wiki/Error-handling).
 ## 3. Пользовательские сценарии (Use Cases)
 
 ### UC-01. Загрузка CSV-файла
