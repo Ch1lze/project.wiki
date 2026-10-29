@@ -2,13 +2,13 @@
 
 ## 1. Анализ и планирование
 
-- **1.1.** Анализ требований к системе — [[Анализ требований к системе](https://github.com/Ch1lze/project/issues/3)](https://github.com/Ch1lze/project/issues/3).
-- **1.2.** Подготовка и проверка набора данных о ДТП — [[Подготовка датасета ДТП](https://github.com/Ch1lze/project/issues/19)](https://github.com/Ch1lze/project/issues/19).
+- **1.1.** Анализ требований к системе — [[Анализ требований к системе](https://github.com/Ch1lze/project/issues/3)]
+- **1.2.** Подготовка и проверка набора данных о ДТП — [[Подготовка датасета ДТП](https://github.com/Ch1lze/project/issues/19)]
 - **1.3.** Определение критериев качества и приоритетов.
 
 ## 2. Проектирование
 
-- **2.1.** Проектирование архитектуры приложения — [[Проектирование структуры приложения](https://github.com/Ch1lze/project/issues/5)](https://github.com/Ch1lze/project/issues/5).
+- **2.1.** Проектирование архитектуры приложения — [[Проектирование структуры приложения](https://github.com/Ch1lze/project/issues/5)]
 - **2.2.** Проектирование структуры пользовательского интерфейса — [[Проектирование структуры приложения](https://github.com/Ch1lze/project/issues/5)](https://github.com/Ch1lze/project/issues/5).
 - **2.3.** Определение структуры модулей обработки данных — [[Проектирование структуры приложения](https://github.com/Ch1lze/project/issues/5)](https://github.com/Ch1lze/project/issues/5).
 
