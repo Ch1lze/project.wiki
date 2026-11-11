@@ -50,3 +50,5 @@
 
 - [Team](https://github.com/Ch1lze/project/wiki/Team) — состав команды, распределение ролей, RACI-матрица и должностные инструкции.
 - [Development](https://github.com/Ch1lze/project/wiki/Development) — процесс разработки, Scrum, Definition of Done и правила работы с Kanban-доской.
+
+[Estimation](https://github.com/Ch1lze/project/wiki/Estimation) — оценки и расписание лабораторной № 5.
