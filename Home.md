@@ -52,3 +52,5 @@
 - [Development](https://github.com/Ch1lze/project/wiki/Development) — процесс разработки, Scrum, Definition of Done и правила работы с Kanban-доской.
 
 [Estimation](https://github.com/Ch1lze/project/wiki/Estimation) — оценки и расписание лабораторной № 5.
+
+[Budget](https://github.com/Ch1lze/project/wiki/Budget) — бюджет, движение денежных средств, EVM и сверка часов лабораторной № 6.
