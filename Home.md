@@ -53,4 +53,4 @@
 
 [Estimation](https://github.com/Ch1lze/project/wiki/Estimation) — оценки и расписание лабораторной № 5.
 
-[Budget](https://github.com/Ch1lze/project/wiki/Budget) — бюджет, движение денежных средств, EVM и сверка часов лабораторной № 6.
+[Budget](https://github.com/Ch1lze/project/wiki/Budget) — бюджет проекта, движение денежных средств, EVM и сверка трудозатрат.
